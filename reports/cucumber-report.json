@@ -1,0 +1,805 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-functionality-with-multiple-users;successful-login-with-valid-credentials-from-csv",
+        "keyword": "Scenario Outline",
+        "line": 10,
+        "name": "Successful login with valid credentials from CSV",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 280119674
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "features/step_definitions/steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 436161272
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I login with user from CSV row 0",
+            "match": {
+              "location": "features/step_definitions/steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2727957155
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I should be redirected to the dashboard",
+            "match": {
+              "location": "features/step_definitions/steps.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2019456695
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 54607896
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality-with-multiple-users;successful-login-with-valid-credentials-from-csv",
+        "keyword": "Scenario Outline",
+        "line": 11,
+        "name": "Successful login with valid credentials from CSV",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 250526724
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "features/step_definitions/steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 470917133
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I login with user from CSV row 1",
+            "match": {
+              "location": "features/step_definitions/steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2759625944
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I should be redirected to the dashboard",
+            "match": {
+              "location": "features/step_definitions/steps.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2016736199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 58075646
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality-with-multiple-users;successful-login-with-valid-credentials-from-csv",
+        "keyword": "Scenario Outline",
+        "line": 12,
+        "name": "Successful login with valid credentials from CSV",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 254623024
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "features/step_definitions/steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 424988052
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I login with user from CSV row 2",
+            "match": {
+              "location": "features/step_definitions/steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2810633677
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I should be redirected to the dashboard",
+            "match": {
+              "location": "features/step_definitions/steps.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2016380430
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 52527577
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality-with-multiple-users;successful-login-with-valid-credentials-from-csv",
+        "keyword": "Scenario Outline",
+        "line": 13,
+        "name": "Successful login with valid credentials from CSV",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 250754480
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "features/step_definitions/steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 453901110
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I login with user from CSV row 3",
+            "match": {
+              "location": "features/step_definitions/steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2797764554
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I should be redirected to the dashboard",
+            "match": {
+              "location": "features/step_definitions/steps.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2018160007
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 51856497
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality-with-multiple-users;successful-login-with-valid-credentials-from-csv",
+        "keyword": "Scenario Outline",
+        "line": 14,
+        "name": "Successful login with valid credentials from CSV",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 275182644
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "features/step_definitions/steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 456741797
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I login with user from CSV row 4",
+            "match": {
+              "location": "features/step_definitions/steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2774281114
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I should be redirected to the dashboard",
+            "match": {
+              "location": "features/step_definitions/steps.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2031923470
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 63900029
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality-with-multiple-users;successful-login-with-valid-credentials-from-csv",
+        "keyword": "Scenario Outline",
+        "line": 15,
+        "name": "Successful login with valid credentials from CSV",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 253449559
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "features/step_definitions/steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 481472000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I login with user from CSV row 5",
+            "match": {
+              "location": "features/step_definitions/steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2797191784
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I should be redirected to the dashboard",
+            "match": {
+              "location": "features/step_definitions/steps.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2014805047
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 48233030
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality-with-multiple-users;successful-login-with-valid-credentials-from-csv",
+        "keyword": "Scenario Outline",
+        "line": 16,
+        "name": "Successful login with valid credentials from CSV",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 251453444
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "features/step_definitions/steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 444620578
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I login with user from CSV row 6",
+            "match": {
+              "location": "features/step_definitions/steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2789643550
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I should be redirected to the dashboard",
+            "match": {
+              "location": "features/step_definitions/steps.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2015877939
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 60280652
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality-with-multiple-users;successful-login-with-valid-credentials-from-csv",
+        "keyword": "Scenario Outline",
+        "line": 18,
+        "name": "Successful login with valid credentials from CSV",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 259290369
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "features/step_definitions/steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 460898228
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I login with user from CSV row 8",
+            "match": {
+              "location": "features/step_definitions/steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2697778954
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I should be redirected to the dashboard",
+            "match": {
+              "location": "features/step_definitions/steps.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2030747321
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 61018688
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality-with-multiple-users;successful-login-with-valid-credentials-from-csv",
+        "keyword": "Scenario Outline",
+        "line": 17,
+        "name": "Successful login with valid credentials from CSV",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 270330662
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "features/step_definitions/steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 492807673
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I login with user from CSV row 7",
+            "match": {
+              "location": "features/step_definitions/steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2768791067
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I should be redirected to the dashboard",
+            "match": {
+              "location": "features/step_definitions/steps.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2015061994
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 52342547
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality-with-multiple-users;successful-login-with-valid-credentials-from-csv",
+        "keyword": "Scenario Outline",
+        "line": 19,
+        "name": "Successful login with valid credentials from CSV",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 251652131
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "features/step_definitions/steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 460222781
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I login with user from CSV row 9",
+            "match": {
+              "location": "features/step_definitions/steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2751721013
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I should be redirected to the dashboard",
+            "match": {
+              "location": "features/step_definitions/steps.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2014908608
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 62147144
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality-with-multiple-users;successful-login-with-valid-credentials-from-csv",
+        "keyword": "Scenario Outline",
+        "line": 20,
+        "name": "Successful login with valid credentials from CSV",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 267171853
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "features/step_definitions/steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 462197989
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I login with user from CSV row 10",
+            "match": {
+              "location": "features/step_definitions/steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2771388060
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I should be redirected to the dashboard",
+            "match": {
+              "location": "features/step_definitions/steps.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2030956537
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 58541990
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality-with-multiple-users;successful-login-with-valid-credentials-from-csv",
+        "keyword": "Scenario Outline",
+        "line": 21,
+        "name": "Successful login with valid credentials from CSV",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 266667408
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "features/step_definitions/steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 464456711
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I login with user from CSV row 11",
+            "match": {
+              "location": "features/step_definitions/steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2721426031
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I should be redirected to the dashboard",
+            "match": {
+              "location": "features/step_definitions/steps.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2019879599
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 53749209
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-functionality-with-multiple-users",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login functionality with multiple users",
+    "tags": [],
+    "uri": "features/login.feature"
+  }
+]
